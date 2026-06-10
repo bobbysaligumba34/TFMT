@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tatak Fast Medmain Trading</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+background:#fff;
+}
+
+.topbar{
+background:#003f8c;
+color:#fff;
+padding:10px 40px;
+display:flex;
+justify-content:space-between;
+font-size:14px;
+}
+
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 40px;
+background:#fff;
+box-shadow:0 2px 8px rgba(0,0,0,.08);
+}
+
+.logo h1{
+font-size:34px;
+font-weight:700;
+}
+
+.logo span.green{
+color:#32a852;
+}
+
+.logo span.red{
+color:#d62828;
+}
+
+.logo p{
+font-size:14px;
+font-weight:600;
+color:#555;
+}
+
+.menu{
+display:flex;
+gap:30px;
+list-style:none;
+}
+
+.menu a{
+text-decoration:none;
+color:#222;
+font-weight:600;
+}
+
+.inquire{
+background:#0056d6;
+color:#fff;
+padding:12px 24px;
+border-radius:8px;
+text-decoration:none;
+}
+
+.hero{
+display:grid;
+grid-template-columns:1fr 1fr;
+min-height:600px;
+background:#f6f8fb;
+}
+
+.hero-left{
+padding:80px 40px;
+display:flex;
+flex-direction:column;
+justify-content:center;
+}
+
+.hero-left h4{
+color:#0056d6;
+margin-bottom:10px;
+}
+
+.hero-left h1{
+font-size:72px;
+line-height:1;
+color:#082c63;
+margin-bottom:20px;
+}
+
+.hero-left p{
+font-size:20px;
+line-height:1.8;
+color:#555;
+margin-bottom:30px;
+}
+
+.feature-icons{
+display:flex;
+gap:40px;
+margin:30px 0;
+}
+
+.feature{
+text-align:center;
+}
+
+.feature h3{
+color:#003f8c;
+}
+
+.hero-buttons{
+display:flex;
+gap:20px;
+}
+
+.btn1{
+background:#0056d6;
+color:#fff;
+padding:15px 30px;
+border-radius:8px;
+text-decoration:none;
+}
+
+.btn2{
+border:2px solid #0056d6;
+color:#0056d6;
+padding:15px 30px;
+border-radius:8px;
+text-decoration:none;
+}
+
+.hero-right{
+display:flex;
+justify-content:center;
+align-items:center;
+padding:40px;
+}
+
+.placeholder-big{
+width:100%;
+height:500px;
+border-radius:15px;
+background:#dbeafe;
+border:3px dashed #0056d6;
+display:flex;
+align-items:center;
+justify-content:center;
+font-size:24px;
+color:#0056d6;
+}
+
+.products{
+padding:80px 40px;
+background:#eef3f8;
+text-align:center;
+}
+
+.products h5{
+color:#0056d6;
+font-size:18px;
+}
+
+.products h2{
+font-size:50px;
+color:#003f8c;
+margin:10px 0;
+}
+
+.products p{
+font-size:18px;
+margin-bottom:40px;
+}
+
+.gallery{
+display:grid;
+grid-template-columns:1fr 1fr 1fr 1fr;
+gap:20px;
+align-items:center;
+}
+
+.box{
+height:260px;
+background:#dbeafe;
+border:3px dashed #0056d6;
+border-radius:12px;
+display:flex;
+align-items:center;
+justify-content:center;
+font-weight:bold;
+}
+
+.features-list{
+text-align:left;
+padding-left:20px;
+}
+
+.features-list li{
+margin:15px 0;
+font-size:18px;
+}
+
+.contact-strip{
+background:#003f8c;
+color:white;
+padding:40px;
+display:grid;
+grid-template-columns:1fr 1fr;
+text-align:center;
+}
+
+.contact-strip h3{
+margin-bottom:10px;
+}
+
+.advantages{
+padding:60px 40px;
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:20px;
+}
+
+.card{
+padding:25px;
+text-align:center;
+border:1px solid #e5e5e5;
+border-radius:10px;
+}
+
+.card h3{
+color:#003f8c;
+margin-bottom:10px;
+}
+
+.footer{
+background:#012b63;
+color:white;
+padding:50px 40px;
+display:grid;
+grid-template-columns:2fr 1fr 1fr 1fr;
+gap:30px;
+}
+
+.footer h3{
+margin-bottom:15px;
+}
+
+.footer ul{
+list-style:none;
+}
+
+.footer li{
+margin-bottom:10px;
+}
+
+.copyright{
+background:#001d45;
+color:white;
+text-align:center;
+padding:15px;
+}
+
+@media(max-width:900px){
+
+.hero{
+grid-template-columns:1fr;
+}
+
+.gallery{
+grid-template-columns:1fr;
+}
+
+.advantages{
+grid-template-columns:1fr;
+}
+
+.footer{
+grid-template-columns:1fr;
+}
+
+.contact-strip{
+grid-template-columns:1fr;
+gap:20px;
+}
+
+.navbar{
+flex-direction:column;
+gap:20px;
+}
+
+.menu{
+flex-wrap:wrap;
+justify-content:center;
+}
+
+.hero-left h1{
+font-size:45px;
+}
+}
+</style>
+</head>
+
+<body>
+
+<div class="topbar">
+<div>📞 09151031795 | 09151031794 | 09274996888 | 046-546-4313</div>
+<div>✉ fastservicesmed@yahoo.com</div>
+</div>
+
+<nav class="navbar">
+<div class="logo">
+<h1>TATAK <span class="green">FAST MEDMAIN</span> <span class="red">TRADING</span></h1>
+<p>WATER TREATMENT SPECIALIST</p>
+</div>
+
+<ul class="menu">
+<li><a href="#">HOME</a></li>
+<li><a href="#">ABOUT US</a></li>
+<li><a href="#">PRODUCTS</a></li>
+<li><a href="#">SERVICES</a></li>
+<li><a href="#">GALLERY</a></li>
+<li><a href="#">CONTACT US</a></li>
+</ul>
+
+<a href="#" class="inquire">INQUIRE NOW</a>
+</nav>
+
+<section class="hero">
+
+<div class="hero-left">
+
+<h4>CLEAN WATER. BETTER LIFE.</h4>
+
+<h1>WATER TREATMENT SPECIALIST</h1>
+
+<p>
+Tatak Fast Medmain Trading offers high-quality water filtration systems
+for your home. Safe, clean and reliable water solutions for your family.
+</p>
+
+<div class="feature-icons">
+<div class="feature">
+<h3>SAFE</h3>
+<p>Clean & Safe Water</p>
+</div>
+
+<div class="feature">
+<h3>PURE</h3>
+<p>Remove Impurities</p>
+</div>
+
+<div class="feature">
+<h3>RELIABLE</h3>
+<p>High Performance</p>
+</div>
+</div>
+
+<div class="hero-buttons">
+<a href="#" class="btn1">VIEW PRODUCTS</a>
+<a href="#" class="btn2">CONTACT US</a>
+</div>
+
+</div>
+
+<div class="hero-right">
+<div class="placeholder-big">
+YOUR MAIN PRODUCT IMAGE
+</div>
+</div>
+
+</section>
+
+<section class="products">
+
+<h5>OUR PRODUCTS</h5>
+
+<h2>RESIDENTIAL WATER FILTER</h2>
+
+<p>
+Manual Backwash Multi-media with 4 stages filtration system designed for your home and family.
+</p>
+
+<div class="gallery">
+
+<div class="box">IMAGE 1</div>
+<div class="box">IMAGE 2</div>
+<div class="box">IMAGE 3</div>
+
+<ul class="features-list">
+<li>✔ Manual Backwash Multi-media</li>
+<li>✔ 4 Stages Filtration</li>
+<li>✔ High Quality and Durable</li>
+<li>✔ Easy to Install and Maintain</li>
+<li>✔ Ideal for Home Use</li>
+</ul>
+
+</div>
+
+</section>
+
+<section class="contact-strip">
+
+<div>
+<h3>Call us now for inquiries</h3>
+<h2>09151031795 | 09151031794</h2>
+<h2>09274996888 | 046-546-4313</h2>
+</div>
+
+<div>
+<h3>Email us</h3>
+<h2>fastservicesmed@yahoo.com</h2>
+</div>
+
+</section>
+
+<section class="advantages">
+
+<div class="card">
+<h3>QUALITY PRODUCTS</h3>
+<p>We provide top quality water filtration systems built to last.</p>
+</div>
+
+<div class="card">
+<h3>EXPERT SERVICE</h3>
+<p>Professional installation and support.</p>
+</div>
+
+<div class="card">
+<h3>CUSTOMER SATISFACTION</h3>
+<p>Your satisfaction is our priority.</p>
+</div>
+
+<div class="card">
+<h3>PERFECT FOR HOME</h3>
+<p>Affordable and efficient solutions.</p>
+</div>
+
+</section>
+
+<footer class="footer">
+
+<div>
+<h2>TATAK FAST MEDMAIN TRADING</h2>
+<p>WATER TREATMENT SPECIALIST</p>
+<br>
+<p>Clean Water. Better Life.</p>
+</div>
+
+<div>
+<h3>QUICK LINKS</h3>
+<ul>
+<li>Home</li>
+<li>About Us</li>
+<li>Products</li>
+<li>Services</li>
+<li>Gallery</li>
+<li>Contact Us</li>
+</ul>
+</div>
+
+<div>
+<h3>CONTACT US</h3>
+<p>09151031795</p>
+<p>09151031794</p>
+<p>09274996888</p>
+<p>046-546-4313</p>
+</div>
+
+<div>
+<h3>FOLLOW US</h3>
+<p>Facebook</p>
+</div>
+
+</footer>
+
+<div class="copyright">
+© 2024 Tatak Fast Medmain Trading. All Rights Reserved.
+</div>
+
+</body>
+</html>
